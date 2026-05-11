@@ -1,0 +1,185 @@
+:root {
+  --primary-pink: #ff85a2;
+  --secondary-pink: #ffb3c1;
+  --soft-pink: #ffe5ec;
+  --white: #ffffff;
+  --dark-text: #4a4a4a;
+  --accent-yellow: #ffcf33;
+  --glass: rgba(255, 255, 255, 0.85);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, var(--white) 0%, var(--soft-pink) 100%);
+  color: var(--dark-text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+#app {
+  width: 100%;
+  max-width: 450px;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(255, 133, 162, 0.2);
+  padding: 40px 30px;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo-container {
+  position: relative;
+  display: inline-block;
+}
+
+.sunflower-icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+  animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: var(--primary-pink);
+  margin-bottom: 5px;
+}
+
+p.subtitle {
+  font-size: 0.9rem;
+  color: #888;
+  font-weight: 400;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-pink);
+  margin-left: 5px;
+}
+
+input, select, textarea {
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px solid transparent;
+  background: var(--white);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--secondary-pink);
+  box-shadow: 0 4px 15px rgba(255, 133, 162, 0.15);
+}
+
+.order-btn {
+  background: linear-gradient(90deg, var(--primary-pink), var(--secondary-pink));
+  color: white;
+  padding: 18px;
+  border: none;
+  border-radius: 15px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(255, 133, 162, 0.3);
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.order-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 25px rgba(255, 133, 162, 0.4);
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #25d366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+.sunflower-decoration {
+  position: absolute;
+  width: 150px;
+  opacity: 0.1;
+  z-index: -1;
+}
+
+.sunflower-top-right {
+  top: -50px;
+  right: -50px;
+}
+
+.sunflower-bottom-left {
+  bottom: -50px;
+  left: -50px;
+}
